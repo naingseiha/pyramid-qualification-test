@@ -1,0 +1,70 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Build output
+/build/
+out/
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Gradle
+.gradle/
+!gradle-wrapper.jar
+gradle-app.setting
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+
+# Generated files
+bin/
+gen/
+tmp/
+*.swp
+
+# Coverage and test reports
+*.ec
+*.exec
+*.coverage
+coverage/
+test-results/
+*.test
+/test-output/
+
+# Backup files
+*.bak
+*.tmp
+*.orig
+*.rej
+
+# Environment files
+*.env
+*.properties.local
